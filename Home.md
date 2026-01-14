@@ -1,6 +1,6 @@
 # Welcome to the OpenEyes PH Wiki!
 
-In this Wiki, I'll document the process of localizing and adapting OpenEyes into the current (2024) Philippine Healthcare system.
+In this Wiki, I'll document the process of localizing and adapting [OpenEyes](https://github.com/DittyEyeroll5/openeyes/wiki/OpenEyes) into the current (2024) Philippine Healthcare system.
 
 ## Scope
 The documentation in this wiki includes:
