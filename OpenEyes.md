@@ -4,7 +4,7 @@ tags: OpenEyes, Introduction
 
 # What is OpenEyes?
 ---
-![image alt](https://raw.githubusercontent.com/openeyes/openeyes.github.io/master/img/logo.png =200x200)
+![OpenEyes Logo](https://raw.githubusercontent.com/openeyes/openeyes.github.io/master/img/logo.png)
 ### OpenEyes Electronic Patient Record
 ---
 OpenEyes is an open-source electronic medical record (EMR) developed by the [Apperta Foundation](https://apperta.org/). It was developed with the ophthalmologist in mind, acknowledging the unique nuances of ophthalmic examination, and documentation of various procedures. 
