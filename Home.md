@@ -9,7 +9,7 @@ The documentation in this wiki includes:
 - Translating NHS Concepts into the closest Philippine Equivalent
 - Translating UK ophthalmic terminology into Philippine ophthalmic terminology
 - Translating NHS OPCS Codes into the current PHIC RVS Codes
-- Providing Instructions to installing OpenEyes instances
+- [Providing Instructions to installing OpenEyes instances](https://github.com/DittyEyeroll5/openeyes/wiki/Installation-Instructions)
 
 ## Disclaimer
 While this is maintained on my personal repository, the author will try to remain as objective as possible but personal comments may be included in codeboxes for context and creative expression.
