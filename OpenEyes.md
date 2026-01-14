@@ -1,7 +1,3 @@
----
-tags: OpenEyes, Introduction
----
-
 # What is OpenEyes?
 ---
 ![OpenEyes Logo](https://raw.githubusercontent.com/openeyes/openeyes.github.io/master/img/logo.png)
